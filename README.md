@@ -1,63 +1,102 @@
-<h2 align="center">Hi👋, I'm Anuj!</h2>
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&pause=1000&color=F713EA&multiline=true&random=false&width=800&lines=A+passionate+DevOps+Engineer+from+India.)](https://git.io/typing-svg)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Automate.%20Deploy.%20Repeat.&fontSize=60&animation=twinkling)
 
-## ⚡ Technologies & Tools
+![Hi, I'm Anuj](https://readmes.pages.dev/text/say/Hi%2C%20I'm%20Anuj/typing/size-48)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F713EA&center=true&vCenter=true&width=700&lines=A+passionate+DevOps+Engineer+from+India;Windows+Server+%7C+IIS+%7C+SQL+Server;AWS+%7C+Docker+%7C+CI%2FCD+%7C+Terraform)](https://git.io/typing-svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-anujkem-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anujkem/)
+[![X](https://img.shields.io/badge/X-@anujrebuild-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/anujrebuild)
+
+</div>
+
+[![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/anujk)
+
+![About me](https://readmes.pages.dev/text/about-me/underline/size-30)
+
+- 🏥 DevOps / IT Engineer managing **Windows Server infra** for a large multi-server hospital environment
+- 🔧 Daily work: **IIS** (ASP.NET Core + legacy .NET Framework), **SQL Server Always On**, SSL/TLS, network security, VPN
+- 🚀 Self-hosted **GitHub Actions** CI/CD pipelines for multiple production apps
+- ☁️ **On-Prem → AWS** hybrid setups, disaster recovery (On-Prem → S3 → RDS)
+- 🎓 B.Tech CSE (AI), Galgotia College of Engineering and Technology
+
+[![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/anujk)
+
+![Tech stack](https://readmes.pages.dev/text/tech-stack/underline/size-30)
 
 ### 🪟 Windows Server & Enterprise Infra
-**Windows Server 2019/2022**, **IIS** (Site & App Pool Management, SSL, URL Rewrite), **Active Directory**, **Hyper-V**, **RDP Hardening**, **PowerShell**
+**Windows Server 2019/2022** · **IIS** (Sites & App Pools, SSL, URL Rewrite, ARR) · **Active Directory** · **Hyper-V** · **RDP Hardening** · **PowerShell**
 
-### 🗄️ Databases & Data Management
-**SQL Server** (Always On Availability Groups, Replication, Performance Tuning), **MySQL**, **MongoDB**, **DynamoDB**
+### 🗄️ Databases
+**SQL Server** (Always On AG, Replication, Performance Tuning) · **MySQL** · **MongoDB** · **DynamoDB**
 
-### ☁️ Cloud & Infrastructure
-**AWS**: EC2, S3, RDS, IAM, VPC, Route 53, Load Balancer, Disaster Recovery (On-Prem → S3 → RDS)
-
-### 🐧 OS & Scripting
-**Operating Systems & Languages**: Linux, Windows, Bash, PowerShell, Python, Shell Scripting
+### ☁️ Cloud
+**AWS**: EC2 · S3 · RDS · IAM · VPC · Route 53 · Load Balancer · Disaster Recovery
 
 ### 🐳 DevOps & Automation
-**Tools**: Docker, Kubernetes (K8s), Amazon ECS, Amazon EKS
-**CI/CD**: GitHub Actions (Self-Hosted Runners), Jenkins, GitLab CI, ArgoCD
-**Infrastructure as Code**: Terraform, Ansible
+**Containers**: Docker · Kubernetes · Amazon ECS · Amazon EKS
+**CI/CD**: GitHub Actions (Self-Hosted Runners) · Jenkins · GitLab CI · ArgoCD
+**IaC**: Terraform · Ansible
 
-### 🧪 Monitoring & Logging
-Prometheus, Grafana, CloudWatch, ELK Stack, Event Log Auditing
+### 🧪 Monitoring & 🔐 Security
+Prometheus · Grafana · CloudWatch · ELK Stack · Event Log Auditing
+IAM · SSH · KMS · OpenVPN · Firewall · SSL/TLS · Network Segmentation
 
-### 🔐 Security & Networking
-IAM, SSH, KMS, OpenVPN, Firewall, SSL/TLS Certificate Management, Network Segmentation
+### 🐧 OS & Scripting
+Linux · Windows · Bash · PowerShell · Python · Shell Scripting
 
-### 🔄 DevOps Methodology
-- ✅ **DevOps Practices**: CI (Continuous Integration), CD (Continuous Delivery & Deployment)
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="aws" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" height="40" alt="docker" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" height="40" alt="terraform" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" height="40" alt="jenkins" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" height="40" alt="githubactions" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" height="40" alt="nginx" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" height="40" alt="windows" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="sqlserver" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" height="40" alt="mysql" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" height="40" alt="grafana" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" height="40" alt="git" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="40" alt="python" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="40" alt="javascript" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" height="40" alt="typescript" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" height="40" alt="react" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" height="40" alt="dotnet" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" height="40" alt="csharp" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" height="40" alt="html5" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" height="40" alt="css3" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" height="40" alt="c" />&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus" />
+
+</div>
+
+[![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/anujk)
+
+![Methodology](https://readmes.pages.dev/text/say/DevOps%20Methodology/underline/size-30)
+
+- ✅ **CI/CD**: Continuous Integration, Continuous Delivery & Deployment
 - 🔁 **Git Workflow**: GitHub Flow
-- 🏥 **Enterprise Ops**: On-Prem to Cloud Hybrid Architecture, Zero-Downtime Deployments, Automated Backup Strategies
+- 🏥 **Enterprise Ops**: On-Prem to Cloud Hybrid, Zero-Downtime Deployments, Automated Backup Strategies
 
----
+[![divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/anujk)
 
-### 💻 Languages & Frameworks
+![Contact](https://readmes.pages.dev/text/contact/underline/size-30)
 
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="30" alt="dotnet" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus" />
-</div>
+<div align="center">
 
-### ☁️ DevOps, Cloud & Infra Icons
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-anujkem-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anujkem/)
+[![X](https://img.shields.io/badge/X-@anujrebuild-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/anujrebuild)
 
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="30" alt="aws" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="30" alt="kubernetes" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="30" alt="terraform" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="30" alt="jenkins" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="30" alt="githubactions" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="30" alt="nginx" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="30" alt="windows" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="30" alt="grafana" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git" />
-</div>
+⚡ Building reliable infrastructure, one pipeline at a time
 
----
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
 
-<h5 align="left">📫 Contact with me:</h5>
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/anujkem/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"/>
-  </a>
-  <a href="https://x.com/anujkem" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"/>
-  </a>
-  <a href="https://discord.com/anujkem" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"/>
-  </a>
 </div>
